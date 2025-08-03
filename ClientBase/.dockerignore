@@ -1,0 +1,11 @@
+target/
+!target/*.jar
+!target/ClientBase-1.0-SNAPSHOT.jar
+.git
+.gitignore
+README.md
+.idea/
+*.iml
+.gigaide/
+src/test/
+src/main/resources/application-test.yml 
